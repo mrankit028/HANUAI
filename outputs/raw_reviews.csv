@@ -1,0 +1,6 @@
+Primary Key,Title,Review Text,Date,Rating,Source,Reviewer Name
+1,greattv,thistvisamazingwithgreatpicturequalityandsound,2023-01-01,5,Best Buy Canada,John
+2,poorquality,thetvbrokeafteraweekverydisappointedwiththebuildquality,2023-01-02,1,Best Buy Canada,Jane
+3,excellentvalue,excellentvalueformoneyhighlyrecommendthispurchase,2023-01-03,5,Best Buy Canada,Bob
+4,disappointed,poorcustomerserviceandtheproductarriveddamaged,2023-01-04,2,Best Buy Canada,Alice
+5,amazingfeatures,amazingfeaturesandeasytouselovethesmartcapabilities,2023-01-05,5,Best Buy Canada,Charlie
